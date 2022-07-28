@@ -4,4 +4,4 @@ Welcome to the tiup wiki!
 
 [TiUP Releases](https://github.com/pingcap/tiup/releases)
 
-[TiUP Mirror Update]()
+[TiUP Mirror Update](https://github.com/pingcap/tiup/wiki/TiUP-Mirror-update)
